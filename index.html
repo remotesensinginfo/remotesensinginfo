@@ -379,10 +379,10 @@
       gap: 0.3rem;
     }
 
-    /* Projects & Research Cards */
+    /* Projects, Datasets & Research Cards */
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 1.25rem;
     }
 
@@ -545,7 +545,7 @@
       </a>
       <nav>
         <a href="#active-software" class="nav-links-hide-mobile">Software</a>
-        <a href="#projects-research" class="nav-links-hide-mobile">Projects &amp; Publications</a>
+        <a href="#projects-research" class="nav-links-hide-mobile">Projects, Data &amp; Papers</a>
         <a href="#archived-software" class="nav-links-hide-mobile">Archived</a>
         <a href="https://github.com/remotesensinginfo" target="_blank" rel="noopener noreferrer" class="btn-github-nav">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -571,6 +571,9 @@
         </a>
         <a href="#active-software" class="btn-secondary">
           Browse Software
+        </a>
+        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bunting%2C%20Pete%22&l=list&p=1&s=10&sort=bestmatch" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+          Zenodo Datasets &nearr;
         </a>
         <a href="https://research.aber.ac.uk/en/persons/pete-bunting/publications/" target="_blank" rel="noopener noreferrer" class="btn-secondary">
           Publications &nearr;
@@ -719,11 +722,11 @@
       </div>
     </section>
 
-    <!-- Projects & Research -->
+    <!-- Projects, Datasets & Research -->
     <section id="projects-research" class="section-divider">
       <div class="section-header">
-        <h2>Projects &amp; Research</h2>
-        <p>Applied global ecosystem monitoring initiatives and peer-reviewed publications underpinned by these tools.</p>
+        <h2>Projects, Open Datasets &amp; Research</h2>
+        <p>Applied global ecosystem monitoring initiatives, open-access geospatial datasets, and academic publications.</p>
       </div>
 
       <div class="projects-grid">
@@ -743,17 +746,32 @@
           </div>
         </article>
 
-        <!-- Publications -->
+        <!-- Open Datasets on Zenodo -->
         <article class="project-card">
           <div>
-            <span class="project-badge">Academic Output</span>
-            <h3>Peer-Reviewed Publications</h3>
+            <span class="project-badge">Open Data</span>
+            <h3>Published Datasets on Zenodo</h3>
             <p>
-              Research articles, datasets, and methodological papers covering multi-sensor Earth observation, synthetic aperture radar (SAR), wetland and mangrove dynamics, big data analytics, and open-source geospatial software.
+              Open-access global and regional Earth observation datasets—including Global Mangrove Watch extent baselines, change maps, biomass layers, and reference validation products—archived with persistent DOIs on Zenodo.
             </p>
           </div>
           <div class="card-links">
-            <a href="https://research.aber.ac.uk/en/persons/pete-bunting/publications/" target="_blank" rel="noopener noreferrer">Aberystwyth University Publication List &nearr;</a>
+            <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bunting%2C%20Pete%22&l=list&p=1&s=10&sort=bestmatch" target="_blank" rel="noopener noreferrer">Browse Zenodo Datasets &nearr;</a>
+          </div>
+        </article>
+
+        <!-- Publications & Academic Profile -->
+        <article class="project-card">
+          <div>
+            <span class="project-badge">Academic Output</span>
+            <h3>Publications &amp; Researcher Profile</h3>
+            <p>
+              Peer-reviewed articles, methodological papers, and research outputs covering multi-sensor Earth observation, synthetic aperture radar (SAR), wetland dynamics, big data analytics, and open-source geospatial software.
+            </p>
+          </div>
+          <div class="card-links">
+            <a href="https://research.aber.ac.uk/en/persons/pete-bunting/publications/" target="_blank" rel="noopener noreferrer">Publication List &nearr;</a>
+            <a href="https://orcid.org/0000-0002-7435-0148" target="_blank" rel="noopener noreferrer">ORCID (0000-0002-7435-0148) &nearr;</a>
           </div>
         </article>
 
@@ -827,9 +845,11 @@
         Developed by <strong>Pete Bunting</strong> &amp; collaborators &middot; Department of Geography and Earth Sciences, Aberystwyth University.
       </div>
       <div class="footer-links">
-        <a href="https://www.globalmangrovewatch.org" target="_blank" rel="noopener noreferrer">Global Mangrove Watch</a>
+        <a href="https://orcid.org/0000-0002-7435-0148" target="_blank" rel="noopener noreferrer">ORCID</a>
+        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bunting%2C%20Pete%22&l=list&p=1&s=10&sort=bestmatch" target="_blank" rel="noopener noreferrer">Zenodo</a>
         <a href="https://research.aber.ac.uk/en/persons/pete-bunting/publications/" target="_blank" rel="noopener noreferrer">Publications</a>
-        <a href="https://github.com/remotesensinginfo" target="_blank" rel="noopener noreferrer">github.com/remotesensinginfo</a>
+        <a href="https://www.globalmangrovewatch.org" target="_blank" rel="noopener noreferrer">Global Mangrove Watch</a>
+        <a href="https://github.com/remotesensinginfo" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </footer>
